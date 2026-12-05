@@ -1,0 +1,35 @@
+.f16{
+	color:#000;
+	font-size:14px;
+}
+﻿.custom-toggler .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,102,203, 0.7)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+.zedong-color{
+    color:#af0000;
+}
+
+.nav .nav-link {
+    color:#323232
+}
+
+.nav .active {
+    color: #0168b7;
+    font-weight: bold;
+}
+
+    .nav .active .nav-link {
+        color: #0168b7;
+        font-weight: bold;
+    }
+ 
+
+.title {
+    font-weight:bold;
+    color: #0168b7;
+    padding-bottom:10px;
+    width: 250px;
+    border-bottom: 3px solid #0168b7;
+}
+ 

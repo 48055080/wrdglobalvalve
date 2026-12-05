@@ -1,0 +1,25 @@
+{
+    "name": "wrdglobalvalve",
+    "main": "worker/index.js",
+    "compatibility_date": "2026-12-03",
+    "assets": {
+        "directory": "./dist",
+        "binding": "ASSETS",
+        "run_worker_first": [
+            "/api/*"
+        ]
+    },
+    "d1_databases": [
+        {
+            "binding": "DB",
+            "database_name": "wrdglobalvalve-messages",
+            "database_id": "b9828d8d-91de-4f8a-b93d-73507aaf9b62",
+            "migrations_dir": "worker/migrations"
+        }
+    ],
+    "vars": {
+        "SITE_ID": "6",
+        "TENANT_ID": "6",
+        "ALLOWED_ORIGIN": "https://www.wrdglobalvalve.com"
+    }
+}
